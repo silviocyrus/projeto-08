@@ -1,0 +1,283 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+header {
+  width: 100%;
+  height: 74px;
+  padding: 20px 0px;
+  background-color: black;
+}
+header,
+.header--content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .header--content nav ul li {
+  list-style: none;
+  display: inline-block;
+  margin: 0px 35px;
+  font-size: 20px;
+}
+header .header--content nav ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+header .header--content nav ul li a:hover {
+  color: #4c0c27;
+}
+.section--banner--container {
+  width: 100%;
+  height: auto;
+  margin: 0px auto;
+}
+.section--banner--container__content {
+  width: 100%;
+  height: 100vh;
+  height: calc(100vh - 74px);
+  background-image: url(./imagens/capa.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.section--sinopse--container {
+  width: 100%;
+  height: auto;
+  padding: 50px 20px;
+  background-color: #f2f2f2;
+}
+.section--sinopse--container__content {
+  width: 80%;
+  max-width: 1024px;
+  margin: 10px auto 10px auto;
+  text-align: center;
+}
+.section--sinopse--container__content h1 {
+  font-size: 36px;
+  margin-top: 30px;
+}
+.section--sinopse--container__content h2 {
+  font-size: 28px;
+  margin-bottom: 50px;
+}
+.section--sinopse--container__content p {
+  font-size: 20px;
+  margin-bottom: 12px;
+  text-align: justify;
+}
+.section--canais--container {
+  width: 100%;
+  height: auto;
+  padding: 50px 20px;
+  background-color: #e6e6e6;
+}
+.section--canais--container__content {
+  width: 80%;
+  max-width: 1024px;
+  margin: 10px auto 10px auto;
+  text-align: center;
+}
+.section--canais--container__content h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: white;
+}
+.section--canais--container {
+  background-color: #302136;
+}
+.section--canais--container__content .img--canais {
+  width: 80%;
+  margin-bottom: 60px;
+  box-shadow: 0px 0px 20px 3px #ffffff;
+}
+.section--branding--container__content {
+  width: 90%;
+  height: auto;
+  padding: 50px 20px;
+  opacity: 0.9;
+
+  text-align: justify;
+  margin: 0px auto 50px auto;
+}
+
+.section--canais--container,
+.section--canais--container__content ul li {
+  list-style: none;
+  font-size: 20px;
+  margin-top: 20px;
+  color: white;
+}
+
+.section--canais--container .section--canais--container__content ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.section--canais .section--branding--container__content p {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: white;
+}
+.section--temporadas--container {
+  width: 100%;
+  height: auto;
+  padding: 50px 20px;
+  background-color: #e6e6e6;
+}
+.section--temporadas--container__content {
+  width: 80%;
+  max-width: 1024px;
+  margin: 10px auto 10px auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section--temporadas--container__content h2 {
+  font-size: 28px;
+  margin-bottom: 50px;
+}
+
+.section--temporadas--container__content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.section--temporadas--container__content ul li {
+  width: 100%;
+  max-height: 160px;
+  font-size: 20px;
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #f0f0f0;
+  box-shadow: 0px 0px 10px 3px #cac4c4;
+  border-radius: 4px;
+}
+.section--temporadas--container__content ul li h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+  text-align: left;
+  text-decoration: underline;
+}
+.section--temporadas--container__content ul li p {
+  font-size: 16px;
+  text-align: justify;
+}
+
+.section--container--imagens {
+  width: 100%;
+  padding: 40px 20px;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+.section--container--imagens h2,
+.section--container--imagens p {
+  font-size: 20px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* === CONTAINER COM BARRA DE ROLAGEM === */
+.section--container--imagens__content {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+
+  overflow-x: auto; /* ✅ cria a barra de rolagem horizontal */
+  overflow-y: hidden; /* esconde a rolagem vertical */
+  white-space: nowrap; /* impede quebra de linha */
+  gap: 20px; /* espaço entre imagens */
+  padding: 20px;
+
+  background-color: #302036;
+
+  scroll-behavior: smooth; /* rolagem suave */
+}
+
+/* === PERSONALIZAÇÃO DA BARRA DE ROLAGEM === */
+.section--container--imagens__content::-webkit-scrollbar {
+  height: 10px; /* altura da barra */
+}
+
+.section--container--imagens__content::-webkit-scrollbar-track {
+  background: #1c1c1c; /* cor do trilho */
+  border-radius: 10px;
+}
+
+.section--container--imagens__content::-webkit-scrollbar-thumb {
+  background-color: #8a2be2; /* cor da barra */
+  border-radius: 10px;
+  border: 2px solid #1c1c1c; /* cria contraste */
+}
+
+.section--container--imagens__content::-webkit-scrollbar-thumb:hover {
+  background-color: #b15eff; /* cor ao passar o mouse */
+}
+
+/* === IMAGENS === */
+.section--container--imagens__content img {
+  flex: 0 0 auto;
+  width: 200px;
+  border-radius: 6px;
+  box-shadow: 0px 0px 20px 3px #ffffff;
+  transition: transform 0.3s ease;
+}
+
+.section--container--imagens__content img:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  width: 100%;
+  padding: 30px 0;
+  color: #fff;
+  text-align: center;
+  background-color: #302036;
+  font-family: "Segoe UI", Arial, sans-serif;
+  box-shadow: 0px -8px 20px rgba(255, 255, 255, 0.25);
+}
+
+footer .footer--content {
+  width: 90%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 20px 10px;
+  background-color: #2a1b32;
+  border-radius: 10px;
+  box-shadow: 0px 0px 30px 5px rgba(255, 255, 255, 0.3);
+}
+
+footer h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 1px;
+}
+
+footer p {
+  font-size: 16px;
+  color: #ddd;
+  margin: 0;
+}
+
+footer p a {
+  color: #b15eff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+footer p a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
